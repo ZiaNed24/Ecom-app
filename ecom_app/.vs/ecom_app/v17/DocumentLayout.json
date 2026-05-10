@@ -1,0 +1,282 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ESHOP\\Desktop\\dotnetwork\\ecom_app\\ecom_app\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B665022E-7327-4555-A559-21C22D1E66A0}|ecom_app\\ECOM.API.csproj|c:\\users\\eshop\\desktop\\dotnetwork\\ecom_app\\ecom_app\\ecom_app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B665022E-7327-4555-A559-21C22D1E66A0}|ecom_app\\ECOM.API.csproj|solutionrelative:ecom_app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7037C6E-E0BD-4ABB-8C54-8250EA62300F}|ECOM.Services\\ECOM.Services.csproj|c:\\users\\eshop\\desktop\\dotnetwork\\ecom_app\\ecom_app\\ecom.services\\mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7037C6E-E0BD-4ABB-8C54-8250EA62300F}|ECOM.Services\\ECOM.Services.csproj|solutionrelative:ecom.services\\mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7037C6E-E0BD-4ABB-8C54-8250EA62300F}|ECOM.Services\\ECOM.Services.csproj|c:\\users\\eshop\\desktop\\dotnetwork\\ecom_app\\ecom_app\\ecom.services\\interfaces\\iadminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7037C6E-E0BD-4ABB-8C54-8250EA62300F}|ECOM.Services\\ECOM.Services.csproj|solutionrelative:ecom.services\\interfaces\\iadminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7037C6E-E0BD-4ABB-8C54-8250EA62300F}|ECOM.Services\\ECOM.Services.csproj|c:\\users\\eshop\\desktop\\dotnetwork\\ecom_app\\ecom_app\\ecom.services\\services\\adminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7037C6E-E0BD-4ABB-8C54-8250EA62300F}|ECOM.Services\\ECOM.Services.csproj|solutionrelative:ecom.services\\services\\adminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDD4805E-0BD0-4786-9B11-4CC620EE9753}|ECOM.Models\\ECOM.Dtos.csproj|c:\\users\\eshop\\desktop\\dotnetwork\\ecom_app\\ecom_app\\ecom.models\\responsedtos\\userresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDD4805E-0BD0-4786-9B11-4CC620EE9753}|ECOM.Models\\ECOM.Dtos.csproj|solutionrelative:ecom.models\\responsedtos\\userresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B665022E-7327-4555-A559-21C22D1E66A0}|ecom_app\\ECOM.API.csproj|c:\\users\\eshop\\desktop\\dotnetwork\\ecom_app\\ecom_app\\ecom_app\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B665022E-7327-4555-A559-21C22D1E66A0}|ecom_app\\ECOM.API.csproj|solutionrelative:ecom_app\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7037C6E-E0BD-4ABB-8C54-8250EA62300F}|ECOM.Services\\ECOM.Services.csproj|c:\\users\\eshop\\desktop\\dotnetwork\\ecom_app\\ecom_app\\ecom.services\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7037C6E-E0BD-4ABB-8C54-8250EA62300F}|ECOM.Services\\ECOM.Services.csproj|solutionrelative:ecom.services\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B665022E-7327-4555-A559-21C22D1E66A0}|ecom_app\\ECOM.API.csproj|c:\\users\\eshop\\desktop\\dotnetwork\\ecom_app\\ecom_app\\ecom_app\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B665022E-7327-4555-A559-21C22D1E66A0}|ecom_app\\ECOM.API.csproj|solutionrelative:ecom_app\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7037C6E-E0BD-4ABB-8C54-8250EA62300F}|ECOM.Services\\ECOM.Services.csproj|c:\\users\\eshop\\desktop\\dotnetwork\\ecom_app\\ecom_app\\ecom.services\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7037C6E-E0BD-4ABB-8C54-8250EA62300F}|ECOM.Services\\ECOM.Services.csproj|solutionrelative:ecom.services\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDD4805E-0BD0-4786-9B11-4CC620EE9753}|ECOM.Models\\ECOM.Dtos.csproj|c:\\users\\eshop\\desktop\\dotnetwork\\ecom_app\\ecom_app\\ecom.models\\requestdtos\\createuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDD4805E-0BD0-4786-9B11-4CC620EE9753}|ECOM.Models\\ECOM.Dtos.csproj|solutionrelative:ecom.models\\requestdtos\\createuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDD4805E-0BD0-4786-9B11-4CC620EE9753}|ECOM.Models\\ECOM.Dtos.csproj|c:\\users\\eshop\\desktop\\dotnetwork\\ecom_app\\ecom_app\\ecom.models\\requestdtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDD4805E-0BD0-4786-9B11-4CC620EE9753}|ECOM.Models\\ECOM.Dtos.csproj|solutionrelative:ecom.models\\requestdtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDD4805E-0BD0-4786-9B11-4CC620EE9753}|ECOM.Models\\ECOM.Dtos.csproj|c:\\users\\eshop\\desktop\\dotnetwork\\ecom_app\\ecom_app\\ecom.models\\requestdtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDD4805E-0BD0-4786-9B11-4CC620EE9753}|ECOM.Models\\ECOM.Dtos.csproj|solutionrelative:ecom.models\\requestdtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E1362C9-6907-42C4-95F1-13D92872B96F}|ECOM.DbServices\\ECOM.DbServices.csproj|c:\\users\\eshop\\desktop\\dotnetwork\\ecom_app\\ecom_app\\ecom.dbservices\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E1362C9-6907-42C4-95F1-13D92872B96F}|ECOM.DbServices\\ECOM.DbServices.csproj|solutionrelative:ecom.dbservices\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E1362C9-6907-42C4-95F1-13D92872B96F}|ECOM.DbServices\\ECOM.DbServices.csproj|c:\\users\\eshop\\desktop\\dotnetwork\\ecom_app\\ecom_app\\ecom.dbservices\\entities\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E1362C9-6907-42C4-95F1-13D92872B96F}|ECOM.DbServices\\ECOM.DbServices.csproj|solutionrelative:ecom.dbservices\\entities\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E1362C9-6907-42C4-95F1-13D92872B96F}|ECOM.DbServices\\ECOM.DbServices.csproj|c:\\users\\eshop\\desktop\\dotnetwork\\ecom_app\\ecom_app\\ecom.dbservices\\entities\\ecomdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E1362C9-6907-42C4-95F1-13D92872B96F}|ECOM.DbServices\\ECOM.DbServices.csproj|solutionrelative:ecom.dbservices\\entities\\ecomdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B665022E-7327-4555-A559-21C22D1E66A0}|ecom_app\\ECOM.API.csproj|c:\\users\\eshop\\desktop\\dotnetwork\\ecom_app\\ecom_app\\ecom_app\\ecom.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B665022E-7327-4555-A559-21C22D1E66A0}|ecom_app\\ECOM.API.csproj|solutionrelative:ecom_app\\ecom.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\ESHOP\\Desktop\\dotnetwork\\ecom_app\\ecom_app\\ECOM.Models\\ResponseDtos\\UserResponseDto.cs",
+              "RelativeDocumentMoniker": "ECOM.Models\\ResponseDtos\\UserResponseDto.cs",
+              "ToolTip": "C:\\Users\\ESHOP\\Desktop\\dotnetwork\\ecom_app\\ecom_app\\ECOM.Models\\ResponseDtos\\UserResponseDto.cs",
+              "RelativeToolTip": "ECOM.Models\\ResponseDtos\\UserResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T19:25:13.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ESHOP\\Desktop\\dotnetwork\\ecom_app\\ecom_app\\ecom_app\\Program.cs",
+              "RelativeDocumentMoniker": "ecom_app\\Program.cs",
+              "ToolTip": "C:\\Users\\ESHOP\\Desktop\\dotnetwork\\ecom_app\\ecom_app\\ecom_app\\Program.cs",
+              "RelativeToolTip": "ecom_app\\Program.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T19:08:45.794Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\ESHOP\\Desktop\\dotnetwork\\ecom_app\\ecom_app\\ecom_app\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "ecom_app\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\ESHOP\\Desktop\\dotnetwork\\ecom_app\\ecom_app\\ecom_app\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "ecom_app\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T19:08:20.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdminService.cs",
+              "DocumentMoniker": "C:\\Users\\ESHOP\\Desktop\\dotnetwork\\ecom_app\\ecom_app\\ECOM.Services\\Services\\AdminService.cs",
+              "RelativeDocumentMoniker": "ECOM.Services\\Services\\AdminService.cs",
+              "ToolTip": "C:\\Users\\ESHOP\\Desktop\\dotnetwork\\ecom_app\\ecom_app\\ECOM.Services\\Services\\AdminService.cs",
+              "RelativeToolTip": "ECOM.Services\\Services\\AdminService.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAmwDoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T19:07:25.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\ESHOP\\Desktop\\dotnetwork\\ecom_app\\ecom_app\\ECOM.Services\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "ECOM.Services\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\ESHOP\\Desktop\\dotnetwork\\ecom_app\\ecom_app\\ECOM.Services\\Services\\AuthService.cs",
+              "RelativeToolTip": "ECOM.Services\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T19:06:46.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "C:\\Users\\ESHOP\\Desktop\\dotnetwork\\ecom_app\\ecom_app\\ECOM.Services\\Mappings\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "ECOM.Services\\Mappings\\MappingProfile.cs",
+              "ToolTip": "C:\\Users\\ESHOP\\Desktop\\dotnetwork\\ecom_app\\ecom_app\\ECOM.Services\\Mappings\\MappingProfile.cs",
+              "RelativeToolTip": "ECOM.Services\\Mappings\\MappingProfile.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwBAAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T19:05:19.997Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IAdminService.cs",
+              "DocumentMoniker": "C:\\Users\\ESHOP\\Desktop\\dotnetwork\\ecom_app\\ecom_app\\ECOM.Services\\Interfaces\\IAdminService.cs",
+              "RelativeDocumentMoniker": "ECOM.Services\\Interfaces\\IAdminService.cs",
+              "ToolTip": "C:\\Users\\ESHOP\\Desktop\\dotnetwork\\ecom_app\\ecom_app\\ECOM.Services\\Interfaces\\IAdminService.cs",
+              "RelativeToolTip": "ECOM.Services\\Interfaces\\IAdminService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T19:04:12.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\ESHOP\\Desktop\\dotnetwork\\ecom_app\\ecom_app\\ECOM.Services\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "ECOM.Services\\Interfaces\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\ESHOP\\Desktop\\dotnetwork\\ecom_app\\ecom_app\\ECOM.Services\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "ECOM.Services\\Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T19:02:35.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\ESHOP\\Desktop\\dotnetwork\\ecom_app\\ecom_app\\ecom_app\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "ecom_app\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\ESHOP\\Desktop\\dotnetwork\\ecom_app\\ecom_app\\ecom_app\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "ecom_app\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAACAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T18:53:41.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CreateUserDto.cs",
+              "DocumentMoniker": "C:\\Users\\ESHOP\\Desktop\\dotnetwork\\ecom_app\\ecom_app\\ECOM.Models\\RequestDtos\\CreateUserDto.cs",
+              "RelativeDocumentMoniker": "ECOM.Models\\RequestDtos\\CreateUserDto.cs",
+              "ToolTip": "C:\\Users\\ESHOP\\Desktop\\dotnetwork\\ecom_app\\ecom_app\\ECOM.Models\\RequestDtos\\CreateUserDto.cs",
+              "RelativeToolTip": "ECOM.Models\\RequestDtos\\CreateUserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T19:01:09.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\ESHOP\\Desktop\\dotnetwork\\ecom_app\\ecom_app\\ECOM.Models\\RequestDtos\\LoginDto.cs",
+              "RelativeDocumentMoniker": "ECOM.Models\\RequestDtos\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\ESHOP\\Desktop\\dotnetwork\\ecom_app\\ecom_app\\ECOM.Models\\RequestDtos\\LoginDto.cs",
+              "RelativeToolTip": "ECOM.Models\\RequestDtos\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T19:00:41.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\ESHOP\\Desktop\\dotnetwork\\ecom_app\\ecom_app\\ECOM.Models\\RequestDtos\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "ECOM.Models\\RequestDtos\\RegisterDto.cs",
+              "ToolTip": "C:\\Users\\ESHOP\\Desktop\\dotnetwork\\ecom_app\\ecom_app\\ECOM.Models\\RequestDtos\\RegisterDto.cs",
+              "RelativeToolTip": "ECOM.Models\\RequestDtos\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T19:00:01.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\ESHOP\\Desktop\\dotnetwork\\ecom_app\\ecom_app\\ECOM.DbServices\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "ECOM.DbServices\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\ESHOP\\Desktop\\dotnetwork\\ecom_app\\ecom_app\\ECOM.DbServices\\Entities\\User.cs",
+              "RelativeToolTip": "ECOM.DbServices\\Entities\\User.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAwwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T18:43:38.139Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\ESHOP\\Desktop\\dotnetwork\\ecom_app\\ecom_app\\ECOM.DbServices\\Entities\\Role.cs",
+              "RelativeDocumentMoniker": "ECOM.DbServices\\Entities\\Role.cs",
+              "ToolTip": "C:\\Users\\ESHOP\\Desktop\\dotnetwork\\ecom_app\\ecom_app\\ECOM.DbServices\\Entities\\Role.cs",
+              "RelativeToolTip": "ECOM.DbServices\\Entities\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T18:43:26.268Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EcomDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ESHOP\\Desktop\\dotnetwork\\ecom_app\\ecom_app\\ECOM.DbServices\\Entities\\EcomDbContext.cs",
+              "RelativeDocumentMoniker": "ECOM.DbServices\\Entities\\EcomDbContext.cs",
+              "ToolTip": "C:\\Users\\ESHOP\\Desktop\\dotnetwork\\ecom_app\\ecom_app\\ECOM.DbServices\\Entities\\EcomDbContext.cs",
+              "RelativeToolTip": "ECOM.DbServices\\Entities\\EcomDbContext.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAQwBEAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T09:47:32.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ECOM.API.csproj",
+              "DocumentMoniker": "C:\\Users\\ESHOP\\Desktop\\dotnetwork\\ecom_app\\ecom_app\\ecom_app\\ECOM.API.csproj",
+              "RelativeDocumentMoniker": "ecom_app\\ECOM.API.csproj",
+              "ToolTip": "C:\\Users\\ESHOP\\Desktop\\dotnetwork\\ecom_app\\ecom_app\\ecom_app\\ECOM.API.csproj",
+              "RelativeToolTip": "ecom_app\\ECOM.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAcAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-04T14:38:44.464Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

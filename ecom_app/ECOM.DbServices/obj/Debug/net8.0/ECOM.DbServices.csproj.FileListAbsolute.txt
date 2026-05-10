@@ -1,0 +1,14 @@
+C:\Users\ESHOP\Desktop\dotnetwork\ecom_app\ecom_app\ECOM.DbServices\bin\Debug\net8.0\ECOM.DbServices.deps.json
+C:\Users\ESHOP\Desktop\dotnetwork\ecom_app\ecom_app\ECOM.DbServices\bin\Debug\net8.0\ECOM.DbServices.dll
+C:\Users\ESHOP\Desktop\dotnetwork\ecom_app\ecom_app\ECOM.DbServices\bin\Debug\net8.0\ECOM.DbServices.pdb
+C:\Users\ESHOP\Desktop\dotnetwork\ecom_app\ecom_app\ECOM.DbServices\obj\Debug\net8.0\ECOM.DbServices.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ESHOP\Desktop\dotnetwork\ecom_app\ecom_app\ECOM.DbServices\obj\Debug\net8.0\ECOM.DbServices.AssemblyInfoInputs.cache
+C:\Users\ESHOP\Desktop\dotnetwork\ecom_app\ecom_app\ECOM.DbServices\obj\Debug\net8.0\ECOM.DbServices.AssemblyInfo.cs
+C:\Users\ESHOP\Desktop\dotnetwork\ecom_app\ecom_app\ECOM.DbServices\obj\Debug\net8.0\ECOM.DbServices.csproj.CoreCompileInputs.cache
+C:\Users\ESHOP\Desktop\dotnetwork\ecom_app\ecom_app\ECOM.DbServices\obj\Debug\net8.0\ECOM.DbServices.dll
+C:\Users\ESHOP\Desktop\dotnetwork\ecom_app\ecom_app\ECOM.DbServices\obj\Debug\net8.0\refint\ECOM.DbServices.dll
+C:\Users\ESHOP\Desktop\dotnetwork\ecom_app\ecom_app\ECOM.DbServices\obj\Debug\net8.0\ECOM.DbServices.pdb
+C:\Users\ESHOP\Desktop\dotnetwork\ecom_app\ecom_app\ECOM.DbServices\obj\Debug\net8.0\ref\ECOM.DbServices.dll
+C:\Users\ESHOP\Desktop\dotnetwork\ecom_app\ecom_app\ECOM.DbServices\bin\Debug\net8.0\ECOM.DbServices.runtimeconfig.json
+C:\Users\ESHOP\Desktop\dotnetwork\ecom_app\ecom_app\ECOM.DbServices\obj\Debug\net8.0\ECOM.DbServices.csproj.AssemblyReference.cache
+C:\Users\ESHOP\Desktop\dotnetwork\ecom_app\ecom_app\ECOM.DbServices\obj\Debug\net8.0\ECOM.DbServices.genruntimeconfig.cache
