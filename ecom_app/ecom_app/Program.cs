@@ -29,8 +29,8 @@ builder.Services.AddDbContext<EcomDbContext>(options =>
 // =======================
 builder.Services.AddScoped<IAuthService, AuthService>();
 builder.Services.AddScoped<IAdminService, AdminService>();
-
-
+builder.Services.AddScoped<IUserService, UserService>();
+builder.Services.AddScoped<IVendorService, VendorService>();
 // =======================
 // AUTO MAPPER
 
@@ -41,10 +41,10 @@ builder.Services.AddAutoMapper(cfg => { }, typeof(MappingProfile));
 
 builder.Services.AddCors(options =>
 {
-    options.AddPolicy("ReactApp",
+    options.AddPolicy("AllowAll",
         policy =>
         {
-            policy.WithOrigins("http://localhost:5173")
+            policy.AllowAnyOrigin()
                   .AllowAnyHeader()
                   .AllowAnyMethod();
         });
@@ -60,7 +60,7 @@ if (app.Environment.IsDevelopment())
 }
 
 app.UseHttpsRedirection();
-app.UseCors("ReactApp");
+app.UseCors("AllowAll");
 
 
 app.UseAuthorization();
